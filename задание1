@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    char c;
+    cout << "Введите символ: ";
+    cin >> c;
+
+    if (c == '+' || c == '-') {
+        cout << "Символ равен + или -" << endl;
+    } else {
+        cout << "Символ не равен ни +, ни -" << endl;
+    }
+
+    return 0;
+}
